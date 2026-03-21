@@ -10,10 +10,10 @@
 # 1. Uvod
 
 ### 1.1 Svrha
-Svrha ovog dokumenta je specifikacija softverskih zahtjeva (SRS) za sustav "Varaždin Tour Manager". Dokument precizno definira funkcionalnosti sustava kako bi razvojni tim mogao pristupiti dizajnu i implementaciji, a naručitelj provjeriti usklađenost s poslovnim potrebama.
+Svrha ovog dokumenta je specifikacija softverskih zahtjeva za poduzeće Varaždin Tour Manager. Dokument definira funkcionalnosti sustava kako bi tehnički tim, odnosno tim programera i inženjera mogao bolje pristupiti dizajnu i implementaciji, a naručitelj provjeriti usklađenost njegovim s poslovnim potrebama i mogućnostima. Iako bi tehnički tim trebao bolje razumjeti sami dokument, njegova glavna funkcija je stavranje povezanosti između njih i naručitelja, stoga bi i naručitelj trebao donekle razumjeti sastav dokumenta te njegovo značenje.
 
 ### 1.2 Opseg
-Sustav je desktop aplikacija namijenjena turističkoj agenciji u Varaždinu za digitalizaciju upravljanja turama i rezervacijama. Rješenje zamjenjuje ručne tablice i sprječava logističke pogreške (dvostruke rezervacije). Sustav će služiti zaposlenicima agencije, a neće uključivati javno web sučelje za klijente.
+Sustav je desktop aplikacija namijenjena turističkoj agenciji u Varaždinu (Varaždin Tour Manager) za digitalizaciju i pomoć u upravljanju turama i rezervacijama. Rješenje zamjenjuje ručne tablice i sprječava logističke pogreške (npr. dvostruke rezervacije). Sustav će služiti zaposlenicima agencije, a neće uključivati javno web sučelje za klijente.
 
 ### 1.3 Definicije, akronimi i skraćenice
 * **SRS**: Specifikacija softverskih zahtjeva (*Software Requirements Specification*).
