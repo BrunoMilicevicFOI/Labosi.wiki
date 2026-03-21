@@ -1,8 +1,8 @@
 # Specifikacija softverskih zahtjeva: Varaždin Tour Manager
 
 **Kolegij:** Programsko inženjerstvo  
-**Autor:** [Tvoje Ime i Prezime]  
 **Akademska godina:** 2025./2026.  
+**Autor:** [Tvoje Ime i Prezime]  
 **Datum:** 21. ožujka 2026.
 
 ---
@@ -10,85 +10,78 @@
 # 1. Uvod
 
 ### 1.1 Svrha
-Ovaj dokument definira specifikaciju softverskih zahtjeva (SRS) za sustav "Varaždin Tour Manager". Namijenjen je razvojnom timu za potrebe dizajna i implementacije te naručitelju (turističkoj agenciji) kao osnova za verifikaciju isporučenog rješenja.
+Svrha ovog dokumenta je specifikacija softverskih zahtjeva (SRS) za sustav "Varaždin Tour Manager". Dokument precizno definira funkcionalnosti sustava kako bi razvojni tim mogao pristupiti dizajnu i implementaciji, a naručitelj provjeriti usklađenost s poslovnim potrebama.
 
 ### 1.2 Opseg
-Sustav je desktop aplikacija namijenjena digitalizaciji upravljanja turističkim turama u okolici Varaždina. Rješenje eliminira probleme ručnog vođenja evidencije, sprječava prekoračenje kapaciteta i omogućuje analitičko praćenje prihoda. Sustav nije namijenjen krajnjim klijentima (web booking), već isključivo zaposlenicima agencije za interni rad.
+Sustav je desktop aplikacija namijenjena turističkoj agenciji u Varaždinu za digitalizaciju upravljanja turama i rezervacijama. Rješenje zamjenjuje ručne tablice i sprječava logističke pogreške (dvostruke rezervacije). Sustav će služiti zaposlenicima agencije, a neće uključivati javno web sučelje za klijente.
 
 ### 1.3 Definicije, akronimi i skraćenice
-* **SRS**: Specifikacija softverskih zahtjeva.
-* **Tura**: Definirani turistički izlet s pripadajućim terminom i cijenom.
-* **Kapacitet**: Maksimalno dopušten broj sudionika po turi.
-* **Overbooking**: Situacija u kojoj broj rezervacija premašuje kapacitet (sustav ovo mora spriječiti).
+* **SRS**: Specifikacija softverskih zahtjeva (*Software Requirements Specification*).
+* **Tura**: Pojedinačna usluga agencije s fiksnim terminom i kapacitetom.
+* **Overbooking**: Prekoračenje maksimalnog broja dopuštenih mjesta po turi.
 
 ### 1.4 Reference
-* Korisnički zahtjevi za Softver za upravljanje turističkim turama (Projektni zadatak).
-* INCOSE smjernice za pisanje zahtjeva.
+* Korisnički zahtjevi za Softver za upravljanje turističkim turama u okolici Varaždina (PDF).
+* Smjernice za pisanje zahtjeva 2.2 (INCOSE standardi).
 
 ### 1.5 Struktura dokumenta
-Dokument prati standardnu strukturu: uvodni kontekst, opći opis arhitekture i korisnika, detaljna tablica funkcionalnih zahtjeva sa skicama, nefunkcionalni parametri te finalni wireframe prikazi.
+Dokument sadrži uvodni dio, opći opis arhitekture, detaljnu tablicu zahtjeva s prioritetima (1-3), nefunkcionalne zahtjeve te vizualne skice zaslona (wireframes).
 
 ---
 
 # 2. Opći opis
 
 ### 2.1 Perspektiva proizvoda
-Varaždin Tour Manager je samostalna desktop aplikacija. Sustav će se izvoditi na Windows operacijskom sustavu i komunicirati s lokalnom bazom podataka radi osiguranja brzine odziva u realnom vremenu.
+Varaždin Tour Manager je samostalno softversko rješenje koje se izvodi na Windows platformi unutar lokalne mreže agencije.
 
 ### 2.2 Funkcije proizvoda
-Glavne funkcionalne cjeline su:
-1. **Administracija tura**: Definiranje kataloga i resursa.
-2. **Operativno upravljanje**: Unos i validacija rezervacija.
-3. **Analitika**: Generiranje financijskih izvještaja i statistika popunjenosti.
+Glavne funkcije sustava su:
+* Administracija kataloga tura i termina.
+* Evidencija rezervacija klijenata uz automatsku provjeru kapaciteta.
+* Financijsko i statističko izvještavanje o poslovanju.
 
 ### 2.3 Karakteristike korisnika
-* **Administratori (Organizatori)**: Upravljaju cijelim sustavom i vide financijske izvještaje.
-* **Agenti**: Korisnici s ograničenim pravima, fokusirani na rad s klijentima i unos rezervacija.
+* **Organizatori tura**: Napredni korisnici koji upravljaju bazom izleta i financijama.
+* **Agenti**: Operativni zaposlenici fokusirani na brzi unos rezervacija i rad s klijentima.
 
 ---
 
 # 3. Funkcionalni zahtjevi
 
-U skladu sa smjernicama, zahtjevi su atomarni i koriste imperativni oblik "Sustav će omogućiti".
+U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerljivosti. Prioriteti su označeni brojevima: **1 (Najviši)**, **2 (Srednji)**, **3 (Nizak)**.
 
-| ID | Zahtjev | Obrazloženje | Prioritet |
+| ID | Zahtjev (Sustav će omogućiti...) | Obrazloženje | Prioritet |
 | :--- | :--- | :--- | :---: |
-| **F01** | Sustav će omogućiti **unos nove ture** s nazivom, datumom, cijenom i kapacitetom. | Omogućuje kreiranje osnovne ponude. | Visok |
-| **F02** | Sustav će omogućiti **izmjenu podataka** o terminima i cijenama aktivnih tura. | Osigurava ažurnost podataka u realnom vremenu. | Srednji |
-| **F03** | Sustav će omogućiti **brisanje tura** koje nisu imale realizirane rezervacije. | Čišćenje baze od nepotrebnih podataka. | Nizak |
-| **F04** | Sustav će omogućiti **prikaz liste slobodnih mjesta** za svaku turu. | Ključno za brzu informaciju agentu tijekom prodaje. | Visok |
-| **F05** | Sustav će omogućiti **unos podataka o klijentu** i broju osoba pri rezervaciji. | Omogućuje evidenciju prodaje. | Visok |
-| **F06** | Sustav će **onemogućiti unos rezervacije** ako bi ona premašila zadani kapacitet. | Sprječava logističke pogreške (overbooking). | Visok |
-| **F07** | Sustav će omogućiti **generiranje izvještaja o prihodima** po razdobljima. | Omogućuje praćenje profitabilnosti agencije. | Srednji |
-| **F08** | Sustav će omogućiti **prikaz postotka popunjenosti** po pojedinim turama. | Pomaže u strateškom planiranju budućih tura. | Srednji |
-
-### 3.1 Skice zaslona uz zahtjeve
-*(Upute s Moodle-a nalažu da skice budu i ovdje. Ispod svake skice ukratko opiši na koji se zahtjev odnosi.)*
-
-![Skica_Glavni_Ekran](link_na_sliku_1)
-*Slika 1. Prikaz slobodnih mjesta i lista tura (Povezano s F04)*
+| **F01** | **Unos nove ture** s nazivom, datumom, cijenom i maksimalnim kapacitetom. | Osnovni preduvjet za rad agencije. | 1 |
+| **F02** | **Prikaz popisa tura** s trenutnim brojem slobodnih mjesta u realnom vremenu. | Sprječava pogreške pri prodaji. | 1 |
+| **F03** | **Unos rezervacije** unosom imena klijenta, kontakta i broja osoba. | Glavna operativna funkcija. | 1 |
+| **F04** | **Blokiranje rezervacije** ako broj osoba premašuje preostali kapacitet ture. | Eliminira "overbooking". | 1 |
+| **F05** | **Izmjenu podataka** o postojećim turama (cijena, termin, opis). | Prilagodba promjenama na tržištu. | 2 |
+| **F06** | **Izradu izvještaja o prihodima** za odabrano vremensko razdoblje. | Financijsko praćenje poslovanja. | 2 |
+| **F07** | **Prikaz prihoda** po svakoj pojedinačnoj turi zasebno. | Analiza profitabilnosti izleta. | 2 |
+| **F08** | **Statistički prikaz popunjenosti** svih tura u tekućem mjesecu. | Planiranje kapaciteta za budućnost. | 3 |
 
 ---
 
 # 4. Nefunkcionalni zahtjevi
 
-### 4.1 Izgled i upotrebljivost
-* **Zahtjev:** Sučelje mora biti optimizirano za visoku frekvenciju unosa podataka (korištenje tabulatora za prebacivanje polja).
+### 4.1 Izgled i sučelje
+* **Zahtjev:** Sučelje mora biti prilagođeno brzom unosu podataka (podrška za tipkovničke prečace i tabulator).
 
-### 4.2 Sigurnost i razine pristupa
-* **Zahtjev:** Sustav će zahtijevati prijavu korisničkim imenom i lozinkom. Funkcije izvještaja (F07) vidljive su samo razini "Organizator".
+### 4.2 Sigurnost i privatnost
+* **Zahtjev:** Sustav mora podržavati različite razine pristupa; agenti ne smiju vidjeti ukupne prihode agencije.
 
-### 4.3 Izvođenje i okruženje
-* **Zahtjev:** Aplikacija se mora izvoditi na Windows 10/11 operacijskim sustavima bez potrebe za stalnom internetskom vezom (lokalna baza).
+### 4.3 Okruženje i izvođenje
+* **Zahtjev:** Aplikacija se mora izvoditi stabilno na Windows 10/11 okruženju s minimalno 4GB RAM-a.
 
 ---
 
-# 5. Skice zaslona (Wireframe)
+# 5. Skice zaslona
 
-U ovom poglavlju prikazani su detaljni nacrti sučelja prema smjernicama za wireframe.
+U skladu s uputama, skice (wireframe) prikazuju ključne interakcije korisnika s aplikacijom.
 
-1. **Glavna nadzorna ploča**: Pregled svih tura u tekućem mjesecu.
-2. **Dijaloški okvir za rezervaciju**: Forma s validacijom polja (ime, broj telefona, broj mjesta).
-3. **Modul za statistiku**: Grafički prikaz popunjenosti najtraženijih tura (npr. Trakošćan, Špancirfest).
+1. **Skica 5.1: Glavni prozor** - Prikaz liste tura i statusa slobodnih mjesta (Referenca na F02).
+2. **Skica 5.2: Dijalog za rezervaciju** - Sučelje za unos podataka klijenta s validacijom (Referenca na F03 i F04).
+3. **Skica 5.3: Izvještaji** - Grafički i tablični prikaz prihoda i statistike (Referenca na F06 i F08).
 
-*(Umetni ovdje finalne wireframe slike koje si pripremio.)*
+*(Napomena: Ovdje učitaj svoje slike koristeći: `![Opis](link_na_sliku)`)*
