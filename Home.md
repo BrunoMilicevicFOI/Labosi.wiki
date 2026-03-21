@@ -59,7 +59,7 @@ Pomoćnik za organizaciju posjeta Varaždina može se koristiti samo unutar ured
 * Dodati linkove na figmu, i ostale kao u primjeru - **podsjetik**
 
 ### 1.5 Struktura dokumenta
-Dokument teče kroz niz međusobno povezanih dijelova, pri čemu svaki slijedi logičan korak prema detaljnijem razumijevanju rješenja. Početak postavlja osnove te ovdje nalazimo jasnu svrhu, granice projekta i objašnjene pojmove koji će se kasnije upotrebljavati.
+Dokument obuhvaća niz međusobno povezanih dijelova, pri čemu svaki slijedi logičan korak prema detaljnijem razumijevanju rješenja. Početak postavlja osnove te ovdje nalazimo jasnu svrhu, granice projekta te objašnjene pojmove koji će se kasnije upotrebljavati u nastavku.
 
 U drugom poglavlju dana je osnovna prezentacija softverskog alata, s naglaskom na radno okruženje. Tu se ističe tko sve najčešće koristi sustav (npr. koordinatori izleta i zaposlenici odgovorni za prodaju). Pritom dolazi do izražaja koliko performanse računala u uredu mogu ograničiti funkcioniranje aplikacije. Bez redovnog pristupa bazi, sinkronizacija bi bila nestabilna što direktno remeti svaku rutinsku aktivnost unutar tvrtke.
 
