@@ -74,7 +74,13 @@ Završna, peta cjelina, vizualno nadopunjuje specifikaciju kroz skice zaslona ko
 # 2. Opći opis
 
 ### 2.1 Perspektiva proizvoda
-Varaždin Tour Manager je samostalno softversko rješenje koje se izvodi na Windows platformi unutar lokalne mreže agencije.
+Razvoj desktop aplikacije Varaždin Tour Manager (VTM) započinje kako bi zadovoljila potrebe male turističke agencije u Varaždinu, prvenstveno kroz prijenos papirnate dokumentacije u digitalni oblik. Umjesto da osoblje ovisi o fizičkim bilješkama ili jednostavnim tablicama, program nudi jedinstven prostor gdje se ažuriranje tura vrši trenutačno. Zbog toga suradnici lakše vide koje ponude tura imaju mjesta, bez neprestanog slanja poruka među sobom. Komunikacijsko se opterećenje između voditelja i radnika ovim softverskim rješenjem smanjuje, jer je sve vidljivo unutar sučelja. Učestale greške poput dviju rezervacija za isto mjesto se dugoročno uklanjaju.
+Na stolnim računalima ga koriste suradnici u ulozi rezervacija i vođenja financijskih izvještaja. Upravljanje popisom ruta postaje jednostavnije zbog jednostavnog grafičkog sučelja. Stvaranje novih prijava omogućeno je intuitivnim tokom akcija.
+
+**VTM će se oslanjati na sljedeće vanjske komponente:**
+
+1. Računalo u uredu same agencije te operacijski sustav na njemu.
+2. Baza podataka upravlja lokalnim spremanjem informacija o putovanjima te korisnicima. Pohrana se odvija izvan mreže, što smanjuje rizik od vanjskog pristupa. Podaci ostaju dostupni čak i bez internetske veze. Sustav omogućuje brzu pretragu i ažuriranje zapisa tijekom korištenja.
 
 ### 2.2 Funkcije proizvoda
 Glavne funkcije sustava su:
