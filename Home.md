@@ -30,7 +30,7 @@ Pomoćnik za organizaciju posjeta Varaždina može se koristiti samo unutar ured
 
 3. Generiranje financijskih izvještaja i statistika prihoda po razdobljima.
 
-**Organizatorima i administratorima sustava bit će omogućen pristup za:**
+**Administratorima sustava bit će omogućen pristup za:**
 
 1. Definiranje novih turističkih programa i ažuriranje kataloga.
 
@@ -56,11 +56,18 @@ Pomoćnik za organizaciju posjeta Varaždina može se koristiti samo unutar ured
 * **Katalog tura**: Evidencija svih ponuđenih turističkih programa.
 
 ### 1.4 Reference
-* Korisnički zahtjevi za Softver za upravljanje turističkim turama u okolici Varaždina (PDF).
-* Smjernice za pisanje zahtjeva 2.2 (INCOSE standardi).
+* Dodati linkove na figmu, i ostale kao u primjeru - **podsjetik**
 
 ### 1.5 Struktura dokumenta
-Dokument sadrži uvodni dio, opći opis arhitekture, detaljnu tablicu zahtjeva s prioritetima (1-3), nefunkcionalne zahtjeve te vizualne skice zaslona (wireframes).
+Dokument teče kroz niz međusobno povezanih dijelova, pri čemu svaki slijedi logičan korak prema detaljnijem razumijevanju rješenja. Početak postavlja osnove te ovdje nalazimo jasnu svrhu, granice projekta i objašnjene pojmove koji će se kasnije upotrebljavati.
+
+U drugom poglavlju dana je osnovna prezentacija softverskog alata, s naglaskom na radno okruženje. Tu se ističe tko sve najčešće koristi sustav (npr. koordinatori izleta i zaposlenici odgovorni za prodaju). Pritom dolazi do izražaja koliko performanse računala u uredu mogu ograničiti funkcioniranje aplikacije. Bez redovnog pristupa bazi, sinkronizacija bi bila nestabilna što direktno remeti svaku rutinsku aktivnost unutar tvrtke.
+
+U trećem dijelu pobliže se opisuju funkcionalni zahtjevi koje sustav mora zadovoljiti. Na ovom mjestu također nalazimo način na koji će se testirati točnost pojedinih elemenata nakon što budu dodani u sistem. Prioriteti izrade određeni su prema važnosti, primjerice modul za vođenje dostupnih kapaciteta dobiva prednost pri razvoju.
+
+U četvrtoj cjelini definirani su nefunkcionalni zahtjevi koji postavljaju standarde kvalitete za VTM sustav. Fokus je stavljen na intuitivnost, odnosno jednostavnosti korisničkog sučelja, brzinu obrade podataka pri unosu rezervacija te sigurnosne aspekte zaštite informacija. 
+
+Završna, peta cjelina, vizualno nadopunjuje specifikaciju kroz skice zaslona koje služe kao grafički predložak za budući dizajn, ilustrirajući ključne točke interakcije između zaposlenika i aplikacije.
 
 ---
 
