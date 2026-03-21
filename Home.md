@@ -16,12 +16,44 @@ Ova specifikacija ima ključnu ulogu za razvojni tim, posebno za programe i inž
 Svrha ovog dokumenta je specifikacija softverskih zahtjeva za poduzeće Varaždin Tour Manager. Dokument definira funkcionalnosti sustava kako bi tehnički tim, odnosno tim programera i inženjera mogao bolje pristupiti dizajnu i implementaciji, a naručitelj provjeriti usklađenost njegovim s poslovnim potrebama i mogućnostima. Iako bi tehnički tim trebao bolje razumjeti sami dokument, njegova glavna funkcija je stavranje povezanosti između njih i naručitelja, stoga bi i naručitelj trebao donekle razumjeti sastav dokumenta te njegovo značenje.
 
 ### 1.2 Opseg
-Sustav je desktop aplikacija namijenjena turističkoj agenciji u Varaždinu (Varaždin Tour Manager) za digitalizaciju i pomoć u upravljanju turama i rezervacijama. Rješenje zamjenjuje ručne tablice i sprječava logističke pogreške (npr. dvostruke rezervacije). Sustav će služiti zaposlenicima agencije, a neće uključivati javno web sučelje za klijente.
+"Varaždin Tour Manager" (VTM) je specijalizirano softversko rješenje za upravljanje turističkim kapacitetima i rezervacijama koje obuhvaća sve ključne aspekte operativnog poslovanja agencije u Varaždinu. Sustav zaposlenicima omogućuje potpunu kontrolu nad katalogom izleta, od barokne jezgre grada do izleta u okolicu poput Trakošćana. Svaki dan sve više poslova ovisi o preciznosti unosa podataka – zbog toga desktop aplikacija postaje oslonac umjesto papirnatih bilježnica. Umjesto previđanja termina, sada sustav u stvarnom vremenu prikazuje dostupnost. Greške nastale prepisivanjem izbjegavaju se automatskim sinkronizacijama među korisnicima. Kada netko zauzme mjesto, drugi odmah vide ažuriranje. Bez preklapanja dogovora, bez nesporazuma oko rasporeda. Takav pristup sprječava situacije kada je prostor ili usluga dodatno rezervirana. Prethodni način vođenja evidencije rukom naprosto ne može držati korak.
+
+Kada sustav otkrije da nova prijava prelazi dopušteni kapacitet, automatski obaviještava službenika. Unutar platforme za upravljanje turama, korisnici mogu postaviti točne uvjete putovanja – kao što su vrijeme polaska, trošak po osobi, duljina programa ili najveći broj sudionika. Na temelju tih podataka kasnije se stvaraju pregledi koji pokazuju koliko je svaki događaj iskorišten i koliki je prihod ostvaren.
+
+Pomoćnik za organizaciju posjeta Varaždina može se koristiti samo unutar ureda, na službenim uređajima. Pristup imaju jedino djelatnici turističke agencije. Alat nudi mogućnost brzeg planiranja tijekom radnog vremena. Funkcionalnosti uključuju ažuriranje rasporeda u stvarnom vremenu. Sustav podržava praćenje promjena koje donose vođe skupina. Na raspolaganju je cijeli dan, ali izvan radnog okruženja ne radi.
+
+**"Varaždin Tour Manager" bit će dostupan isključivo zaposlenicima agencije putem uredskih računala i omogućit će:**
+
+1. Pretragu i pregled aktivnih turističkih tura u ponudi.
+
+2. Brzi unos rezervacija klijenata uz automatsku provjeru slobodnih kapaciteta.
+
+3. Generiranje financijskih izvještaja i statistika prihoda po razdobljima.
+
+**Organizatorima i administratorima sustava bit će omogućen pristup za:**
+
+1. Definiranje novih turističkih programa i ažuriranje kataloga.
+
+2. Upravljanje cjenicima i maksimalnim limitima sudionika.
+
+3. Nadzor nad ulogama zaposlenika i dozvolama unutar sustava.
+
+**Ono što softver NEĆE omogućiti:**
+
+1. Sustav neće sadržavati javno web sučelje niti mogućnost da krajnji klijenti (turisti) sami rade online rezervacije.
+
+2. Softver neće vršiti funkciju sustava za naplatu karticama.
+
+3. Sustav neće automatski slati marketinške materijale klijentima.
 
 ### 1.3 Definicije, akronimi i skraćenice
 * **SRS**: Specifikacija softverskih zahtjeva (*Software Requirements Specification*).
+* **Varaždin Tour Manager (VTM)**: – naziv softverskog rješenja.
 * **Tura**: Pojedinačna usluga agencije s fiksnim terminom i kapacitetom.
-* **Overbooking**: Prekoračenje maksimalnog broja dopuštenih mjesta po turi.
+* **Prebukiranost**: Prekoračenje maksimalnog broja dopuštenih mjesta po turi.
+* **Kapacitet**: Unaprijed definiran maksimalan broj sudionika koji se mogu prijaviti na pojedinu turu.
+* **Financijski izvještaj**: Dokument koji sustav generira na temelju podataka iz baze, a prikazuje financijske rezultate za neko vremensko razdoblje.
+* **Katalog tura**: Evidencija svih ponuđenih turističkih programa.
 
 ### 1.4 Reference
 * Korisnički zahtjevi za Softver za upravljanje turističkim turama u okolici Varaždina (PDF).
