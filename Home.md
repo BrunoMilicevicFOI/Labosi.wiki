@@ -1,1 +1,1 @@
-# Welcome to the Labosi wiki!
+# 1. Zadaća
