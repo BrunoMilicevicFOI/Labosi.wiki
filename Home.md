@@ -102,7 +102,13 @@ Softver Varaždin Tour Manager (VTM) isključivo je namjenjen za zaposlenike age
 
 ### 2.4 Ograničenja
 
+**Hardverska i mrežna ograničenja** - izvedba programa ovisi o dostupnoj opremi te se program pokreće isključivo na stolnim računalima koja se već koriste u uredskom prostoru. Unatoč tome, važno je da sustav pouzdano funkcionira kroz internu mrežu, jer svaki djelatnik treba imati omogućen trenutni pristup informacijama o rezerviranim i otvorenim terminima.
 
+**Zakonska ograničenja i zaštita podataka** - svaki dio razvoja sustava mora poštovati propise iz GDPR-a. Samo određeni djelatnici imaju dopuštenje do takvih informacija. Naime, sigurnosni mehanizmi sprječavaju neovlašteni pristup te se podaci čuvaju na način koji osigurava privatnost korisnika.
+
+**Operativna i funkcionalna ograničenja** - aplikacija je strogo namijenjena internoj upotrebi i ne nudi javno sučelje za klijente niti mogućnost online naplate. Sustav postavlja fiksno ograničenje na unos rezervacija koje bi dovele do prekoračenja maksimalnog broja sudionika definiranog za svaku pojedinu turu.
+
+**Sigurnosna ograničenja pristupa** - umjesto jedinstvenog ulaza, zaposlenici, odnosno korisnici sustava dobivaju uloge koje određuju što mogu mijenjati. Osobe zadužene za organizaciju i planiranje ne dijele iste mogućnosti kao one koji su zaduženi za komunikaciju i rezervacije.
 
 ---
 
