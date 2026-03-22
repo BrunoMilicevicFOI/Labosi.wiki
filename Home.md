@@ -290,6 +290,18 @@ Desktop aplikacija mora biti dizajnirana i napravljena na način da je jednostav
 
 Desktop aplikacija mora biti respozivna te mora osiguravati da vrijeme odziva pri provjeri dostupnosti slobodnih mjesta za odabranu turu ne prelazi 1 sekundu. Aplikacija mora stablino raditi bez ikakvih problema s najmanje 7 različitih radnih stanica unutar lokalne mreže agencije te bez ikakvog pada u performasama. Iako aplikacija nije sama po sebi zahtjevna, performase softvera uvelike ovise o samome hardverskom sučelju koje agencija posjeduje, zato je bitno da se aplikacija maksimalno optimizira za bolji rad na svakom sustavu. 
 
+### 4.4 Izvođenje softvera i okruženje
+
+* **NZ-04** - _Tehničko okruženje i kompatibilnost_
+
+Aplikacija mora biti u potpunosti kompatibilna s operacijskim sustavom Windows 10 i novijim verzijama s obzirom da je u pitanju desktop rješenje. Isto tako bitno je da agencija ima minimalne hardverske zahtjeve kako bi nesmetano radio na svim uredskim računalima u agenciji uz paralelno korištenje aplikacije od strane više računala.
+
+### 4.5 Sigurnost i privatnost
+
+* **NZ-05** - _Zaštita podataka i autentifikacija_
+
+Pristup svim financijskim podacima mora biti maksimalno strogo ograničen korisničkim imenima te lozinkama. Svi osobni podaci svih turista moraju biti obrađeni te pohranjeni u skladu s važećim GDPR uredbama kako bi sve zakonske regulative bile adekvatno pokrivene.
+
 ---
 
 # 5. Skice zaslona
