@@ -10,7 +10,7 @@
 # 1. Uvod
 
 ### 1.1 Svrha
-U ovome dokumnetu se započinje kao pisanje o specifikacijama softevrskih zahtjeva za tvrtku koja radi u turističkom sektoru u Varaždinu, točnije Varaždin Tour Manager-u. Na početku stoji upravitelj agencije koji više ne želi ručno obavljati zadatke koje računalo, odnosno softver može napraviti bolje. Umjesto toga, fokus je prebačen na alate koji sprječavaju pogreške i olakšavaju svakodnevnicu u radu. Svaki dio dokumenta nosi informacije koje programeri, odnosno razvojni tim mora razumjeti prije nego što krenu s radom. Cilj nije ostvariti nekakvu revoluciju ili nekakvo inovativno rješenje, već jasno reći što treba napraviti. Tehnički opisi služe kao most između zahtjeva naručitelja i razvojnog tima koji će jednog dana pokretati posao. Definiranje zahtjeva je najkritičniji dio jer šumovi u komunikaciji često započinju lošim formulama u dokumentima.
+U ovome dokumentu se započinje kao pisanje o specifikacijama softverskih zahtjeva za tvrtku koja radi u turističkom sektoru u Varaždinu, točnije Varaždin Tour Manager-u. Na početku stoji upravitelj agencije koji više ne želi ručno obavljati zadatke koje računalo, odnosno softver može napraviti bolje. Umjesto toga, fokus je prebačen na alate koji sprječavaju pogreške i olakšavaju svakodnevnicu u radu. Svaki dio dokumenta nosi informacije koje programeri, odnosno razvojni tim mora razumjeti prije nego što krenu s radom. Cilj nije ostvariti nekakvu revoluciju ili nekakvo inovativno rješenje, već jasno reći što treba napraviti. Tehnički opisi služe kao most između zahtjeva naručitelja i razvojnog tima koji će jednog dana pokretati posao. Definiranje zahtjeva je najkritičniji dio jer šumovi u komunikaciji često započinju lošim formulama u dokumentima.
 Ova specifikacija ima ključnu ulogu za razvojni tim, posebno za programe i inženjere, budući da postavlja jasne granice unutar kojih se odvija razvoj. Dokument je uređen tako da ga može pratiti i netehnička osoba, odnosno naručitelj u ovome kontekstu, dopuštajući joj vlastitu procjenu: slaže li se planirani rezultat s poslovnim uvjetima i ograničenjima koji postoje u danoj organizaciji. Dokument postaje polazna točka za timove koji provjeravaju kvalitetetu. Oni po njemu grade testne scenarije kako bi utvrdili poklapaju li se napravljeni dijelovi s prvobitnim smjernicama. 
 
 Svrha ovog dokumenta je specifikacija softverskih zahtjeva za poduzeće Varaždin Tour Manager. Dokument definira funkcionalnosti sustava kako bi tehnički tim, odnosno tim programera i inženjera mogao bolje pristupiti dizajnu i implementaciji, a naručitelj provjeriti usklađenost njegovim s poslovnim potrebama i mogućnostima. Iako bi tehnički tim trebao bolje razumjeti sami dokument, njegova glavna funkcija je stavranje povezanosti između njih i naručitelja, stoga bi i naručitelj trebao donekle razumjeti sastav dokumenta te njegovo značenje.
@@ -18,7 +18,7 @@ Svrha ovog dokumenta je specifikacija softverskih zahtjeva za poduzeće Varaždi
 ### 1.2 Opseg
 "Varaždin Tour Manager" (VTM) je specijalizirano softversko rješenje za upravljanje turističkim kapacitetima i rezervacijama koje obuhvaća sve ključne aspekte operativnog poslovanja agencije u Varaždinu. Sustav zaposlenicima omogućuje potpunu kontrolu nad katalogom izleta, od barokne jezgre grada do izleta u okolicu poput Trakošćana. Svaki dan sve više poslova ovisi o preciznosti unosa podataka – zbog toga desktop aplikacija postaje oslonac umjesto papirnatih bilježnica. Umjesto previđanja termina, sada sustav u stvarnom vremenu prikazuje dostupnost. Greške nastale prepisivanjem izbjegavaju se automatskim sinkronizacijama među korisnicima. Kada netko zauzme mjesto, drugi odmah vide ažuriranje. Bez preklapanja dogovora, bez nesporazuma oko rasporeda. Takav pristup sprječava situacije kada je prostor ili usluga dodatno rezervirana. Prethodni način vođenja evidencije rukom naprosto ne može držati korak.
 
-Kada sustav otkrije da nova prijava prelazi dopušteni kapacitet, automatski obaviještava službenika. Unutar platforme za upravljanje turama, korisnici mogu postaviti točne uvjete putovanja – kao što su vrijeme polaska, trošak po osobi, duljina programa ili najveći broj sudionika. Na temelju tih podataka kasnije se stvaraju pregledi koji pokazuju koliko je svaki događaj iskorišten i koliki je prihod ostvaren.
+Kada sustav otkrije da nova prijava prelazi dopušteni kapacitet, automatski obavještava službenika. Unutar platforme za upravljanje turama, korisnici mogu postaviti točne uvjete putovanja – kao što su vrijeme polaska, trošak po osobi, duljina programa ili najveći broj sudionika. Na temelju tih podataka kasnije se stvaraju pregledi koji pokazuju koliko je svaki događaj iskorišten i koliki je prihod ostvaren.
 
 Pomoćnik za organizaciju posjeta Varaždina može se koristiti samo unutar ureda, na službenim uređajima. Pristup imaju jedino djelatnici turističke agencije. Alat nudi mogućnost brzeg planiranja tijekom radnog vremena. Funkcionalnosti uključuju ažuriranje rasporeda u stvarnom vremenu. Sustav podržava praćenje promjena koje donose vođe skupina. Na raspolaganju je cijeli dan, ali izvan radnog okruženja ne radi.
 
@@ -48,7 +48,7 @@ Pomoćnik za organizaciju posjeta Varaždina može se koristiti samo unutar ured
 
 ### 1.3 Definicije, akronimi i skraćenice
 * **SRS**: Specifikacija softverskih zahtjeva (*Software Requirements Specification*).
-* **Varaždin Tour Manager (VTM)**: – naziv softverskog rješenja.
+* **Varaždin Tour Manager (VTM)** – naziv softverskog rješenja.
 * **Tura**: Pojedinačna usluga agencije s fiksnim terminom i kapacitetom.
 * **Prebukiranost**: Prekoračenje maksimalnog broja dopuštenih mjesta po turi.
 * **Kapacitet**: Unaprijed definiran maksimalan broj sudionika koji se mogu prijaviti na pojedinu turu.
@@ -167,7 +167,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 | :-- | :-- |
 | **Zahtjev** | **Desktop aplikacija je obavezan omogućiti izmjene podataka svih postojećih tura te isto tako njihovo uklanjanje.**|
 | **Obrazloženje** | Podaci s kojima agencija radi, kao što su cijene ruta, njihovo trajanje te samo održavanje tura su vrlo promjenjivi, što zbog valjskih čimbenika, što zbog samih odluka agencije. Također, postojanje mogućnosti brisanja omogućuje te osigurava da se izlete (ture) koje više nisu dostupne te su odrađene ili odgođene mogu obrisati iz sustava trajno.
-| **Prioritet** | 2 |
+| **Prioritet** | 1 |
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 
 ---
