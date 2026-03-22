@@ -180,6 +180,8 @@ LOGIN
 | **Prioritet** | 1 |
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 
+---
+
 ### FZ05 Automatska provjera kapaciteta
 |Identifikator | FZ05 |
 | :-- | :-- |
