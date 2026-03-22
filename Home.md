@@ -202,6 +202,16 @@ LOGIN
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
 
+### FZ07 Izračun prihoda po turi
+|Identifikator | FZ07 |
+| :-- | :-- |
+| **Zahtjev** | Desktop aplikacija je obavezna omogućiti prikaz ukupno ostavrenog prihoda te profita za svaku određenu rutu.** |
+| **Obrazloženje** | Ovom funkcijom agenciji se omogućuje jasan uvid u financije te isplativost ulaganja u pojedine ture koje imaju u ponudi. Uvođenjem ove funkcije uklanja se potreba za dugotrajnim svakodnevnim računanjem prometa na kraju svakog radnog dana i kraja sezone. |
+| **Način provjere** | Usporedba ručnog izračuna prihoda (prihod = umnožak cijene i broja putnika za danu rutu) sa dobivenim rezultatom, odnosno izvješajem od strane aplikacije za različite rute te količinu turista. |
+| **Prioritet** | 2 |
+| **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
+---
+
 
 
 ---
