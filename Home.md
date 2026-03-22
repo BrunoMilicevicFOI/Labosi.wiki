@@ -319,7 +319,7 @@ Skice zaslona su vlastoručno izrađene u online alatu Figma, alatu za dizajn ko
 
 ### 5.2 **Skica glavnog prozora**
 * Prikaz liste tura i statusa slobodnih mjesta
-<img width="1381" height="700" alt="image" src="https://github.com/user-attachments/assets/c190204a-4144-4473-aac8-9e40a8df9918" />
+<img width="1111" height="834" alt="image" src="https://github.com/user-attachments/assets/737588dc-4409-4b56-bfdb-8e9789673de7" />
 
 ### 5.3 **Skica dijaloga za rezervaciju**.
 * Sučelje za unos podataka klijenta s validacijom
