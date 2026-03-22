@@ -180,6 +180,15 @@ LOGIN
 | **Prioritet** | 1 |
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 
+### FZ05 Automatska provjera kapaciteta
+|Identifikator | FZ05 |
+| :-- | :-- |
+| **Zahtjev** | **Desktop aplikacija mora restrektirati unošenje rezervacije ako ona premašuje maskimalni kapacitet turističke ture** |
+| **Obrazloženje** | Ova funkcija je ključna za sprječavanje prebukiranosti tura te svih logističkih problema koji se događaju prilikom ručnog vođenja. Sustav mora djelovati te se ponašati kao zaštitni mehanizam koji automatski sprječava svaku akciju koja bi dovela do prekoračenja kapaciteta za bilo koju turu |
+| **Način provjere** | Testiranje rezervacijom većeg broja mjesta od definiranog limita, odnosno kapaciteta te provjeravanje povratne informacije sustava. Testiranje se prikazuje uspješnim ukoliko sustav dobro reagira te vrati povrtnu informaciju te samim time i grešku. |
+| **Prioritet** | 1 |
+| **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
+
 ---
 # 4. Nefunkcionalni zahtjevi
 
