@@ -315,7 +315,7 @@ Desktop aplikacija mora podržavati sustav koji automatski kreira sigurnosnu kop
 
 # 5. Skice zaslona
 
-Skice zaslona su vlastoručno izrađene u online alatu Figma, alatu za dizajn korisničkog sučelja (GUI-a). Svaka skica zaslona je napravljena na način da funkcionalno, logički i fizički odgovara svih zahtjevima naručitelja.
+Skice zaslona su vlastoručno izrađene u online alatu Figma, alatu za dizajn korisničkog sučelja (GUI-a). Svaka skica zaslona je napravljena na način da funkcionalno, logički i fizički odgovara svim zahtjevima naručitelja.
 
 ### 5.1 **Slika autentifikacije**
 <img width="703" height="657" alt="image" src="https://github.com/user-attachments/assets/d0629568-1315-4b2d-9433-fb6b1a82396d" />
