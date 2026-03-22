@@ -135,18 +135,18 @@ Daljnja specifikacija spomenutih aspekata nije potrebna.
 
 # 3. Funkcionalni zahtjevi
 
-U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerljivosti. Prioriteti su označeni brojevima: **1 (Najviši)**, **2 (Srednji)**, **3 (Nizak)**.
+U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerljivosti. Prioriteti su označeni brojevima od 1 do 3.
 
 LOGIN
 
 ### F01 Pregled kataloga tura
 | Identifikator | FZ01 |
 | :--- | :--- |
-| **Zahtjev** | **Sustav mora omogućiti tablični prikaz svih dostupnih tura.** |
-| **Obrazloženje** | Preglednost kataloga ključna je za brz rad agenata pri informiranju klijenata o ponudi Varaždina. Ovakav prikaz omogućuje zaposlenicima da na jednom mjestu vide sve ključne parametre izleta bez potrebe za otvaranjem pojedinačnih datoteka ili ručnih evidencija[cite: 6]. |
-| **Način provjere** | Provjera otvaranjem glavnog prozora aplikacije i validacija popisa tura iz baze podataka. Testiranje uključuje provjeru učitavaju li se ispravno nazivi, trajanja i cijene za minimalno pet različitih testnih tura. |
-| **Prioritet** | 2 |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
+| **Zahtjev** | **Desktop aplikacija mora omogućiti prikazivanje tablice svih trenutno dostupnih tura.** |
+| **Obrazloženje** | Pregled kataloga ključan je za brz rad pri informiranju gostiju o ponudi trenutnih ruta te ovakav prikaz omogućuje zaposlenicima agencije da vide sve ključne parametre izleta bez potrebe za ručnim evidencijama. |
+| **Način provjere** | testiranje validacijom popisa tura iz baze podataka u kojoj su zapisane ture. Testiranje uključuje provjeru učitavaju li se ispravno svi nazivi, trajanja te cijene testnih tura te provjera kapaciteta te njegova popunjenost. |
+| **Prioritet** | 1 |
+| **Izvor** | Korisnički zahtjevi za Softver za upravljanje turističkim turama u okolici Varaždina |
 | **Porijeklo** | Tim (projektant) |
 
 ---
@@ -154,11 +154,11 @@ LOGIN
 ### FZ02 Unos nove turističke ture
 | Identifikator | FZ02 |
 | :--- | :--- |
-| **Zahtjev** | **Sustav mora omogućiti organizatoru unos nove ture s definiranim parametrima.** |
-| **Obrazloženje** | Agencija mora redovito dodavati sezonske izlete poput Špancirfesta ili posjeta Trakošćanu. Sustav mora podržavati unos specifičnih detalja kao što su maksimalan broj sudionika i cijena po osobi kako bi se izbjegle organizacijske nejasnoće u poslovanju. |
-| **Način provjere** | Unos nove testne ture putem administrativnog sučelja i provjera njezina postojanja u bazi podataka. Potrebno je potvrditi da sustav ispravno sprema sve numeričke vrijednosti i tekstualne opise bez gubitka podataka. |
+| **Zahtjev** | **Sustav mora omogućiti zaposleniku za organizaciju i planiranje unos nove turističke ture.** |
+| **Obrazloženje** | Dio posla turističke agencije je redovito dodavanje te ažuriranje ruta što uključuje sezonske izlete poput Špancirfesta ili posjeta Trakošćanu uz mnoge druge. Desktop aplikacija mora podržavati unos specifičnih detalja kao što su maksimalan broj sudionika rute te cijena po osobi kako bi se izbjegle organizacijske nejasnoće u poslovanju te kako bi se na kraju dobio financijski izvještaj za navedenu turu. |
+| **Način provjere** | Unos nove ture putem administrativnog sučelja te provjera njezina pojavljenja u ažuriranoj bazi podataka. Potrebno je provjeriti da sustav ispravno sprema sve podatke u bazu bez gubitka podataka. |
 | **Prioritet** | 1 |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
+| **Izvor** | Korisnički zahtjevi za Softver za upravljanje turističkim turama u okolici Varaždina |
 | **Porijeklo** | Tim (projektant) |
 
 ---
