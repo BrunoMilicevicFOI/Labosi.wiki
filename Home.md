@@ -84,15 +84,13 @@ Na stolnim računalima ga koriste suradnici u ulozi rezervacija i vođenja finan
 
 ### 2.2 Funkcije proizvoda
 
-**Pregled kataloga turističkih tura** - Zaposleni imaju pristup potpunom izboru tura koje nudi agencija, uz jasno definirane pojedinosti za svaku destinaciju; tu su i sadržaj puta, datum kreiranja, koliko traje te trošak po sudioniku. Kroz ovaj pregled lako se uspoređuju različite mogućnosti, jer je svaka ponuda objašnjena korak po korak.
+**Pregled kataloga turističkih tura** - zaposlenici imaju pristup potpunom izboru tura koje nudi agencija, uz jasno definirane pojedinosti za svaku destinaciju. U katalogu su nevedeni i sadržaj puta, datum kreiranja, koliko traje te trošak po turistu.
 
-**Upravljanje rezervacijama klijenata** - Kada se pojavi nova rezervacija, sustav prima informacije o putnicima te ih automatski pridružuje odabranoj ponudi. Umjesto ručnog traženja, djelatnici mogu pregledati prethodne narudžbe - što ubrzava suradnju s redovitim gostima. Na taj način svaki upis ostaje povezan s konkretnim turističkim aranžmanom.
+**Upravljanje rezervacijama klijenata** - kada se pojavi nova rezervacija, sustav prima informacije o putnicima te ih automatski pridružuje odabranoj ponudi. Umjesto ručnog traženja, djelatnici mogu pregledati prethodne narudžbe što ubrzava suradnju s klijentima. Na taj način svaki upis ostaje povezan s konkretnom turističkom ponudom.
 
-**Provjera i kontrola kapaciteta** - Kada netko doda novu rezervaciju, program odmah pregleda koliko mjesta još ostaje. Ako želi zauzeti više nego što je dopušteno, sustav trenutačno reagira i obavještava o tome. Takav pristup isključuje mogućnost da bude previše gostiju na istoj smjestaji.
+**Provjera i kontrola kapaciteta** - kada netko doda novu rezervaciju, program odmah pregleda koliko mjesta još ostaje. Ako želi zauzeti više nego što je dopušteno, sustav reagira te obavještava o tome. Takav pristup isključuje mogućnost da bude previše gostiju na istoj ruti.
 
-**Izdavanje potvrda o rezervaciji** - sustav stvara službene dokumente spremne za tisak, u kojima su jasno navedeni podaci o vremenu događaja te informacije o korisniku; takvi zapisi djeluju kao dokaz putovanja. Dokumenti pokrivaju bitne detalje, a njihova uloga je evidentiranje dogovorenog termina na službeni način.
-
-**Izrada izvještaja o poslovanju** - Prikupljanje informacija o prodani provodi sustav automatski. Kako vrijeme odmiče, analiziraju se rezultati pojedinačnih tura. Svaki izlet nosi svoj trag u zbirnim podacima. Najtraženiji smjerovi postepeno isplivaju na površinu. Broj gostiju koji su krenuli u put raste s vremenom. Prihodi koje agencija ostvari bilježe se redovito. Na temelju tih zapisa stvaraju se pregledi aktivnosti. U njima je vidljiva dinamika tržišta kroz razdoblje. Periodičnost izvještavanja osigurava kontinuiran pristup podacima. Izvješća pokazuju što ljudi biraju trenutno.
+**Izrada izvještaja o poslovanju** - prikupljanje informacija o popunjenosti kapaciteta na pojedinoj ruti provodi sustav automatski te se time prihodi koje agencija ostvari bilježe redovito. Na temelju tih zapisa stvaraju se pregledi aktivnosti. U njima je vidljiva dinamika tržišta, odnosno ponude i potražnje kroz razdoblje. Periodičnost izvještavanja osigurava kontinuiran pristup podacima.
 
 ### 2.3 Karakteristike korisnika
 * **Organizatori tura**: Napredni korisnici koji upravljaju bazom izleta i financijama.
