@@ -190,6 +190,18 @@ LOGIN
 | **Način provjere** | Testiranje rezervacijom većeg broja mjesta od definiranog limita, odnosno kapaciteta te provjeravanje povratne informacije sustava. Testiranje se prikazuje uspješnim ukoliko sustav dobro reagira te vrati povrtnu informaciju te samim time i grešku. |
 | **Prioritet** | 1 |
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
+---
+
+### FZ06 Prikaz dostupnosti mjesta
+| :-- | :-- |
+| **Zahtjev** | Sustav mora prikazivati preostali broj slobodnih mjesta za svaku pojedinu turu.** |
+| **Obrazloženje** | Zaposlenicima koji rade s gostima je uvijek potrebna brza informacija o preostalom stanju mjesta na pojedinoj ruti zbog davanja ažurnih podataka samome gostu. |
+| **Način provjere** | Potrebno je testirati sustav na način da se unese nova rezervacija te se provjeri je li podatak o stanju kapaciteta za određenu rutu promijenio, odnosno smanjio za točan broj osoba. Također, matematički se može provjeriti radi li sustav (Broj slobodnih mjesta = definirani kapacitet - broj unesenih razlika). |
+| **Prioritet** | 1 |
+| **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
+---
+
+
 
 ---
 # 4. Nefunkcionalni zahtjevi
