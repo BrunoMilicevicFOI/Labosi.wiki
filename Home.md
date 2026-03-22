@@ -137,8 +137,6 @@ Daljnja specifikacija spomenutih aspekata nije potrebna.
 
 U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerljivosti. Prioriteti su označeni brojevima od 1 do 3.
 
-LOGIN
-
 ### FZ01 Pregled kataloga tura
 | Identifikator | FZ01 |
 | :--- | :--- |
