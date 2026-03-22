@@ -239,6 +239,38 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 | **Prioritet** | 1 |
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
+
+## 3.1 Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+
+U početnoj verziji desktop aplikacije Varaždin Tour Manager (VTM) prioritet je stavljen na rješavanje svih problema agencije, poput rješavanja problema dvostrukih rezervacija. Prva faza imeplementacije obuhvaća zahtjeve s najvećim prioritetom, a to su:
+
+* F01 – Pregled kataloga tura (omogućuje osnovni uvid u ponudu)
+
+* F02 – Unos nove turističke ture (neophodno za formiranje baze)
+
+* F04 – Evidencija rezervacije klijenta (osnovni operativni proces)
+
+* F05 – Automatska provjera kapaciteta (ključna zaštita od prebukiranosti)
+
+* F06 – Prikaz dostupnosti mjesta (osigurava točnost informacija agentima)
+
+Nakon uvođenja i testiranja svih funkcionalnosti, odnosno navedenih zahtjeva, u sljedećoj, odnosno drugoj verziji zahtjeva omogućuje se bolje kontrola poslovanja te podataka, te u tu fazu spadaju:
+
+* F03 – Ažuriranje i brisanje tura (održavanje ažurnosti baze)
+
+* F07 – Izračun prihoda po turi (početna financijska analitika)
+
+* F08 – Generiranje izvještaja o ukupnom prihodu (zbirni izvještaji za upravu)
+
+* F10 – Upravljanje razinama pristupa (sigurnosna podjela ovlasti)
+
+U završnim fazama razvoja desktop aplikacije, dodaju se napredni i vizualni alati koji služe za analizu i glađe izvođenje poslovanja te olakšavaju planiranje. U tu rubriku spada:
+
+* F09 – Statistički prikaz najpopularnijih tura (grafički prikazi za analizu tržišta)
+
+U budućnosti se planira razvoj funkcije za automatsko slanje potvrda o rezervaciji klijentima putem e-maila i sms poruke na broj mobilnog uređaja, što nije obuhvaćeno početnom specifikacijom.
+
+---
 # 4. Nefunkcionalni zahtjevi
 
 ### 4.1 Izgled i sučelje
