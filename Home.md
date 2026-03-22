@@ -83,10 +83,16 @@ Na stolnim računalima ga koriste suradnici u ulozi rezervacija i vođenja finan
 2. Baza podataka upravlja lokalnim spremanjem informacija o putovanjima te korisnicima. Pohrana se odvija izvan mreže, što smanjuje rizik od vanjskog pristupa. Podaci ostaju dostupni čak i bez internetske veze. Sustav omogućuje brzu pretragu i ažuriranje zapisa tijekom korištenja.
 
 ### 2.2 Funkcije proizvoda
-Glavne funkcije sustava su:
-* Administracija kataloga tura i termina.
-* Evidencija rezervacija klijenata uz automatsku provjeru kapaciteta.
-* Financijsko i statističko izvještavanje o poslovanju.
+
+**Pregled kataloga turističkih tura** - Zaposleni imaju pristup potpunom izboru tura koje nudi agencija, uz jasno definirane pojedinosti za svaku destinaciju; tu su i sadržaj puta, datum kreiranja, koliko traje te trošak po sudioniku. Kroz ovaj pregled lako se uspoređuju različite mogućnosti, jer je svaka ponuda objašnjena korak po korak.
+
+**Upravljanje rezervacijama klijenata** - Kada se pojavi nova rezervacija, sustav prima informacije o putnicima te ih automatski pridružuje odabranoj ponudi. Umjesto ručnog traženja, djelatnici mogu pregledati prethodne narudžbe - što ubrzava suradnju s redovitim gostima. Na taj način svaki upis ostaje povezan s konkretnim turističkim aranžmanom.
+
+**Provjera i kontrola kapaciteta** - Kada netko doda novu rezervaciju, program odmah pregleda koliko mjesta još ostaje. Ako želi zauzeti više nego što je dopušteno, sustav trenutačno reagira i obavještava o tome. Takav pristup isključuje mogućnost da bude previše gostiju na istoj smjestaji.
+
+**Izdavanje potvrda o rezervaciji** - sustav stvara službene dokumente spremne za tisak, u kojima su jasno navedeni podaci o vremenu događaja te informacije o korisniku; takvi zapisi djeluju kao dokaz putovanja. Dokumenti pokrivaju bitne detalje, a njihova uloga je evidentiranje dogovorenog termina na službeni način.
+
+**Izrada izvještaja o poslovanju** - Prikupljanje informacija o prodani provodi sustav automatski. Kako vrijeme odmiče, analiziraju se rezultati pojedinačnih tura. Svaki izlet nosi svoj trag u zbirnim podacima. Najtraženiji smjerovi postepeno isplivaju na površinu. Broj gostiju koji su krenuli u put raste s vremenom. Prihodi koje agencija ostvari bilježe se redovito. Na temelju tih zapisa stvaraju se pregledi aktivnosti. U njima je vidljiva dinamika tržišta kroz razdoblje. Periodičnost izvještavanja osigurava kontinuiran pristup podacima. Izvješća pokazuju što ljudi biraju trenutno.
 
 ### 2.3 Karakteristike korisnika
 * **Organizatori tura**: Napredni korisnici koji upravljaju bazom izleta i financijama.
