@@ -162,98 +162,12 @@ LOGIN
 ---
 
 ### FZ03 Ažuriranje i brisanje tura
-| Identifikator | FZ03 |
-| :--- | :--- |
-| **Zahtjev** | **Sustav mora omogućiti izmjenu podataka postojećih tura ili njihovo uklanjanje.** |
-| **Obrazloženje** | Podaci poput cijena, trajanja ili termina održavanja tura podložni su čestim promjenama zbog vanjskih faktora. Mogućnost brisanja osigurava da se zastarjeli izleti koji više nisu u ponudi agencije ne prikazuju agentima tijekom svakodnevnog rada s klijentima. |
-| **Način provjere** | Izmjena cijene postojeće testne ture i potvrda da je promjena odmah vidljiva u katalogu. Također je potrebno provjeriti briše li se tura trajno iz vidljivog popisa nakon odabira opcije za uklanjanje iz ponude. |
+| Identifikator | FZ03|
+| :-- | :-- |
+| **Zahtjev** | Desktop aplikacija je obavezan omogućiti izmjene podataka svih postojećih tura te isto tako njihovo uklanjanje.**|
+| **Obrazloženje** | Podaci s kojima agencija radi, kao što su cijene ruta, njihovo trajanje te samo održavanje tura su vrlo promjenjivi, što zbog valjskih čimbenika, što zbog samih odluka agencije. Također, postojanje mogućnosti brisanja omogućuje te osigurava da se izlete (ture) koje više nisu dostupne te su odrađene ili odgođene mogu obrisati iz sustava trajno.
 | **Prioritet** | 2 |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
-| **Porijeklo** | Tim (projektant) |
-
----
-
-### FZ04 Evidencija rezervacije klijenta
-| Identifikator | FZ04 |
-| :--- | :--- |
-| **Zahtjev** | **Sustav mora omogućiti unos rezervacije uz povezivanje klijenta s odabranom turom.** |
-| **Obrazloženje** | Digitalizacija procesa rezervacije rješava problem nepreglednog ručnog praćenja prijava u agenciji. Ovom funkcijom agenti izravno vežu kontakt podatke klijenta s brojem rezerviranih mjesta, što značajno olakšava kasniju komunikaciju i evidenciju. |
-| **Način provjere** | Unos nove rezervacije putem korisničkog sučelja i provjera ispravnog povezivanja s odabranom turom. Provjera se vrši uvidom u bazu rezervacija gdje se mora vidjeti točna veza između imena klijenta i jedinstvenog ID-a ture. |
-| **Prioritet** | 1 |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
-| **Porijeklo** | Tim (projektant) |
-
----
-
-### FZ05 Automatska provjera kapaciteta
-| Identifikator | FZ05 |
-| :--- | :--- |
-| **Zahtjev** | **Sustav mora onemogućiti unos rezervacije ako ona premašuje maksimalni kapacitet ture.** |
-| **Obrazloženje** | Ovo je ključno za sprječavanje prebukiranosti tura i logističkih problema koji su se događali pri dosadašnjem ručnom radu. Sustav mora djelovati kao zaštitni mehanizam koji automatski blokira svaku transakciju koja bi dovela do prekoračenja dopuštenog limita sudionika. |
-| **Način provjere** | Pokušaj rezervacije većeg broja mjesta od definiranog limita za testnu turu i provjera reakcije sustava. Test je uspješan ako sustav prikaže jasno upozorenje i odbije spremiti rezervaciju koja krši pravilo kapaciteta. |
-| **Prioritet** | Visok |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
-| **Porijeklo** | Tim (projektant) |
-
----
-
-### FZ06 Prikaz dostupnosti mjesta
-| Identifikator | FZ06 |
-| :--- | :--- |
-| **Zahtjev** | **Sustav mora prikazati broj preostalih slobodnih mjesta za svaku pojedinu turu.** |
-| **Obrazloženje** | Agentima je u svakom trenutku potrebna brza informacija o stanju popunjenosti pri izravnom radu s klijentom. Ovaj podatak mora biti dinamičan i ažurirati se u realnom vremenu nakon svake uspješno unesene ili otkazane rezervacije u sustavu. |
-| **Način provjere** | Usporedba prikazanog broja slobodnih mjesta s matematičkom razlikom definiranog kapaciteta i broja unesenih rezervacija. Potrebno je izvršiti jednu testnu rezervaciju i potvrditi da se broj slobodnih mjesta automatski umanjio za točan broj osoba. |
-| **Prioritet** | 1 |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
-| **Porijeklo** | Tim (projektant) |
-
----
-
-### FZ07 Izračun prihoda po turi
-| Identifikator | FZ07 |
-| :--- | :--- |
-| **Zahtjev** | **Sustav mora omogućiti prikaz ukupno ostvarenog prihoda za svaku pojedinačnu turu.** |
-| **Obrazloženje** | Ova funkcija omogućuje upravi agencije jasan uvid u financijsku isplativost specifičnih izleta u ponudi. Automatizacijom ovog izračuna eliminira se potreba za dugotrajnim ručnim zbrajanjem prometa na kraju svakog radnog dana ili sezone. |
-| **Način provjere** | Ručni izračun umnoška cijene i broja putnika za testnu turu te usporedba dobivene vrijednosti s rezultatom u sustavu. Potrebno je provjeriti točnost izračuna za ture s različitim cijenama i varijabilnim brojem prijavljenih putnika. |
-| **Prioritet** | 2 |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
-| **Porijeklo** | Tim (projektant) |
-
----
-
-### FZ08 Generiranje izvještaja o ukupnom prihodu
-| Identifikator | FZ08 |
-| :--- | :--- |
-| **Zahtjev** | **Sustav mora generirati zbirni financijski izvještaj za zadano vremensko razdoblje.** |
-| **Obrazloženje** | Potrebno za analizu cjelokupnog poslovanja, osobito tijekom vrhunca turističke sezone u Varaždinu kada je opseg rezervacija najveći. Izvještaj omogućuje vlasniku uvid u ukupnu financijsku sliku bez potrebe za pregledavanjem svake pojedinačne transakcije. |
-| **Način provjere** | Generiranje zbirnog izvještaja za odabrani testni mjesec i potvrda točnosti iskazanog ukupnog iznosa. Provjera uključuje usporedbu zbroja prihoda svih pojedinačnih tura s ukupnom sumom navedenom u generiranom dokumentu. |
-| **Prioritet** | 2 |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
-| **Porijeklo** | Tim (projektant) |
-
----
-
-### FZ09 Statistički prikaz najpopularnijih tura
-| Identifikator | FZ09 |
-| :--- | :--- |
-| **Zahtjev** | **Sustav mora omogućiti statistički pregled tura prema razini njihove popunjenosti.** |
-| **Obrazloženje** | Pomaže organizatorima u preciznom prepoznavanju tura s najvećim interesom klijenata radi boljeg planiranja buduće ponude i resursa. Ovakva statistika vizualno ističe najtraženije izlete, što je ključno za donošenje strateških poslovnih odluka. |
-| **Način provjere** | Vizualna provjera ispravnosti rangiranja tura prema ukupnom broju rezervacija. Testiranje uključuje provjeru generira li sustav ispravne postotke popunjenosti na temelju stvarno unesenih podataka iz baze tura. |
-| **Prioritet** | 3 |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
-| **Porijeklo** | Tim (projektant) |
-
----
-
-### FZ10 Upravljanje razinama pristupa
-| Identifikator | FZ10 |
-| :--- | :--- |
-| **Zahtjev** | **Sustav mora ograničiti funkcionalnosti ovisno o ulozi zaposlenika (agent/organizator).** |
-| **Obrazloženje** | Svaki zaposlenik smije pristupiti samo onim modulima koji su mu nužni za rad kako bi se očuvao integritet i sigurnost podataka. Ovime se sprječava da agenti prodaje slučajno ili namjerno mijenjaju postavke cijena ili brišu važne financijske izvještaje. |
-| **Način provjere** | Prijava u sustav s korisničkim računom koji ima ulogu agenta i pokušaj pristupa administrativnim ili financijskim dijelovima aplikacije. Test je uspješan ako sustav blokira pristup i prikaže obavijest o nedostatku ovlasti. |
-| **Prioritet** | 2 |
-| **Izvor** | Korisnički zahtjevi (str. 2) |
-| **Porijeklo** | Tim (projektant) |
+| **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 
 ---
 
