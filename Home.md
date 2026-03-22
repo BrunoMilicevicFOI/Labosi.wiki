@@ -193,6 +193,7 @@ LOGIN
 ---
 
 ### FZ06 Prikaz dostupnosti mjesta
+|Identifikator | FZ06 |
 | :-- | :-- |
 | **Zahtjev** | Sustav mora prikazivati preostali broj slobodnih mjesta za svaku pojedinu turu.** |
 | **Obrazloženje** | Zaposlenicima koji rade s gostima je uvijek potrebna brza informacija o preostalom stanju mjesta na pojedinoj ruti zbog davanja ažurnih podataka samome gostu. |
