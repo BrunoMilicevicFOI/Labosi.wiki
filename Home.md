@@ -100,7 +100,9 @@ Softver Varaždin Tour Manager (VTM) isključivo je namjenjen za zaposlenike age
 
 **Zaposlenici za komunikaciju i rezervacije** - određeni zaposlenici izvode poslove koji uključuju direktan kontakt s gostima, istovremeno unoseći informacije u program. Različite osobe među njima imaju nejednaku razinu iskustva s tehnologijom zbog čega mora postojati alat koji podržava lakši tijek posla i manje grešaka. Upravo oni vode evidenciju o dogovorenim dolascima, upisuju osnovne podatke gostiju kao što su imena i broj sudionika. Kada obavljaju svoj posao, najčešće koriste funkciju koja pokazuje koliko ima slobodnih mjesta te time sprječavaju prepopunjavanje. Zbog intenzivnog ritma rada, posebno u vrhuncima turističke godine, važno je da sve bude jasno i pouzdano, inače se pojavljuju situacije poput duplih zabilježenih termina.
 
-2.4 nesto
+### 2.4 Ograničenja
+
+
 
 ---
 
