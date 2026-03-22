@@ -284,10 +284,11 @@ Korisničko sučelje aplikacije (GUI) mora biti izvedeno u profesionalnom i mini
 
 Desktop aplikacija mora biti dizajnirana i napravljena na način da je jednostavna te da zaposlenici koji se upoznavaju sustav savladaju njegovo korištenje u najkraćem mogućem roku. Sučelje mora koristiti standardne i intuitivne UI kontrole te padajuće izbornike kako bi se maksimalno smanjila mogućnost pogrešnog unosa podataka od strane korisnika aplikacije. Iako je ovo opcionalna mogućnost (padajući izbornik), najbolji je način odražavanja baze podataka najtočnijom.
 
-Sustav mora podržavati različite razine pristupa; agenti ne smiju vidjeti ukupne prihode agencije.
+### 4.3 Performanse softvera
 
-### 4.3 Okruženje i izvođenje
-* **Zahtjev:** Aplikacija se mora izvoditi stabilno na Windows 10/11 okruženju s minimalno 4GB RAM-a.
+* **NZ03** - _Brzina odziva i procesiranja_
+
+Desktop aplikacija mora biti respozivna te mora osiguravati da vrijeme odziva pri provjeri dostupnosti slobodnih mjesta za odabranu turu ne prelazi 1 sekundu. Aplikacija mora stablino raditi bez ikakvih problema s najmanje 7 različitih radnih stanica unutar lokalne mreže agencije te bez ikakvog pada u performasama. Iako aplikacija nije sama po sebi zahtjevna, performase softvera uvelike ovise o samome hardverskom sučelju koje agencija posjeduje, zato je bitno da se aplikacija maksimalno optimizira za bolji rad na svakom sustavu. 
 
 ---
 
