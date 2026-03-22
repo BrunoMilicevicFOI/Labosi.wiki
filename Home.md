@@ -302,6 +302,12 @@ Aplikacija mora biti u potpunosti kompatibilna s operacijskim sustavom Windows 1
 
 Pristup svim financijskim podacima mora biti maksimalno strogo ograničen korisničkim imenima te lozinkama. Svi osobni podaci svih turista moraju biti obrađeni te pohranjeni u skladu s važećim GDPR uredbama kako bi sve zakonske regulative bile adekvatno pokrivene.
 
+### 4.6 Ostalo
+
+* **NZ-06** - _Sigurnosna pohrana i oporavak_
+
+Desktop aplikacija mora podržavati sustav koji automatski kreira sigurnosnu kopiju (engl. backup) baze podataka svaki određeni vremenski period. U slučaju greške ili kvara sustava, sustav mora omogućiti vraćanje podataka prije kvara, točnije zadnje kopije koja je napravljena. Kopije se rade ciklički, kontinuirano, svaki 3 dan.
+
 ---
 
 # 5. Skice zaslona
