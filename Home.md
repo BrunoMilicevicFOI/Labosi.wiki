@@ -140,7 +140,7 @@ Daljnja specifikacija spomenutih aspekata nije potrebna.
 
 U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerljivosti. Prioriteti su označeni brojevima od 1 do 3.
 
-### FZ01 Pregled kataloga tura
+### FZ01 - Pregled kataloga tura
 | Identifikator | FZ01 |
 | :--- | :--- |
 | **Zahtjev** | **Desktop aplikacija mora omogućiti prikazivanje tablice svih trenutno dostupnih tura.** |
@@ -151,7 +151,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 
 ---
 
-### FZ02 Unos nove turističke ture
+### FZ02 - Unos nove turističke ture
 | Identifikator | FZ02 |
 | :--- | :--- |
 | **Zahtjev** | **Sustav mora omogućiti zaposleniku za organizaciju i planiranje unos nove turističke ture.** |
@@ -162,7 +162,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 
 ---
 
-### FZ03 Ažuriranje i brisanje tura
+### FZ03 - Ažuriranje i brisanje tura
 | Identifikator | FZ03 |
 | :-- | :-- |
 | **Zahtjev** | **Desktop aplikacija je obavezan omogućiti izmjene podataka svih postojećih tura te isto tako njihovo uklanjanje.**|
@@ -172,7 +172,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 
 ---
 
-### FZ04 Evidencija rezervacije klijenata
+### FZ04 - Evidencija rezervacije klijenata
 | Identifikator | FZ04 |
 | :-- | :-- |
 | **Zahtjev** | **Desktop aplikacija mora imati omogućenu opciju unosa rezervacije gosta, podrazumijevajući da je gost u sustavu povezan sa samom rezervacijom te odabranom turom koju je odabrao.** |
@@ -183,7 +183,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 
 ---
 
-### FZ05 Automatska provjera kapaciteta
+### FZ05 - Automatska provjera kapaciteta
 |Identifikator | FZ05 |
 | :-- | :-- |
 | **Zahtjev** | **Desktop aplikacija mora restrektirati unošenje rezervacije ako ona premašuje maskimalni kapacitet turističke ture** |
@@ -193,7 +193,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
 
-### FZ06 Prikaz dostupnosti mjesta
+### FZ06 - Prikaz dostupnosti mjesta
 |Identifikator | FZ06 |
 | :-- | :-- |
 | **Zahtjev** | **Sustav mora prikazivati preostali broj slobodnih mjesta za svaku pojedinu turu.** |
@@ -203,7 +203,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
 
-### FZ07 Izračun prihoda po turi
+### FZ07 - Izračun prihoda po turi
 |Identifikator | FZ07 |
 | :-- | :-- |
 | **Zahtjev** | **Desktop aplikacija je obavezna omogućiti prikaz ukupno ostavrenog prihoda te profita za svaku određenu rutu.** |
@@ -213,7 +213,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
 
-### FZ08 Generiranje izvještaja o ukupnom prihodu
+### FZ08 - Generiranje izvještaja o ukupnom prihodu
 |Identifikator | FZ08 |
 | :-- | :-- |
 | **Zahtjev** | **Desktop aplikacija mora generirati financijski izvještaj za zadano vremensko razdoblje** |
@@ -223,7 +223,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
 
-### FZ09 Statistički prikaz najpopularnijih tura
+### FZ09 - Statistički prikaz najpopularnijih tura
 | Identifikator | FZ09 |
 | :-- | :-- |
 | **Zahtjev** | **Sustav mora omogućiti opcionalan pregled tura prema popularnosti među turistima, odnosno prema njihovoj popunjenosti.** |
@@ -233,7 +233,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 
 ---
-### FZ10 Upravljanje razinama pristupa i registracija u sustav
+### FZ10 - Upravljanje razinama pristupa i registracija u sustav
 | Identifikator | FZ10 |
 | :-- | :-- |
 | **Zahtjev** | **Desktop aplikacija mora pružiti sigurnu registraciju i prijavu u sustav za svakoga zaposlenika te samim time sustav mora ograničiti funkcionalnosti ovisno o tome iz kojeg se sektora zaposlenik prijavio.** |
