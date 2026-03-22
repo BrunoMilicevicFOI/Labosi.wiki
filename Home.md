@@ -212,5 +212,3 @@ U skladu s uputama, skice (wireframe) prikazuju ključne interakcije korisnika s
 1. **Skica 5.1: Glavni prozor** - Prikaz liste tura i statusa slobodnih mjesta (Referenca na F02).
 2. **Skica 5.2: Dijalog za rezervaciju** - Sučelje za unos podataka klijenta s validacijom (Referenca na F03 i F04).
 3. **Skica 5.3: Izvještaji** - Grafički i tablični prikaz prihoda i statistike (Referenca na F06 i F08).
-
-*(Napomena: Ovdje učitaj svoje slike koristeći: `![Opis](link_na_sliku)`)*
