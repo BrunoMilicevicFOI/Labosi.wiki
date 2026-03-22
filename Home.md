@@ -222,7 +222,14 @@ LOGIN
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
 
-
+### FZ09 Statistički prikaz najpopularnijih tura
+| Identifikator | FZ09 |
+| :-- | :-- |
+| **Zahtjev** | **Sustav mora omogućiti opcionalan pregled tura prema popularnosti među turistima, odnosno prema njihovoj popunjenosti.** |
+| **Obrazloženje** | Od velike je pomoći zaposlenicima u preciznom prepoznavanju tura s najvećim interesom turista radi lakšeg budućeg planiranja ponuda i resursa. Ovom se statistikom vizualno ističu najtraženiji izleti, što pomaže u donošenju poslovnih odluka. |
+| **Način provjere** | Vizualna provjera ispravnosti rangiranja svih tura prema rezervacijama. Testiranje se temelji na ispravnom radu s bazom koja daje ažurne i ispravne podatke. |
+| **Prioritet** | 3 |
+| **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 
 ---
 
