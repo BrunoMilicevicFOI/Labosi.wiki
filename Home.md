@@ -273,11 +273,18 @@ U budućnosti se planira razvoj funkcije za automatsko slanje potvrda o rezervac
 ---
 # 4. Nefunkcionalni zahtjevi
 
-### 4.1 Izgled i sučelje
-* **Zahtjev:** Sučelje mora biti prilagođeno brzom unosu podataka (podrška za tipkovničke prečace i tabulator).
+### 4.1 Izgled softvera
 
-### 4.2 Sigurnost i privatnost
-* **Zahtjev:** Sustav mora podržavati različite razine pristupa; agenti ne smiju vidjeti ukupne prihode agencije.
+* **NZ-01** - _Vizualni stil i brendiranje_.
+
+Korisničko sučelje aplikacije (GUI) mora biti izvedeno u profesionalnom i minimalističkom stilu koji koristi službenu paletu boja agencije (opcionalno). Potrebno je osigurati dobar kontrast teksta i pozadine kako bi tekst bio jasno vidljiv te kako bi zaposlenici mogli raditi normalno. Razlog zašto softver mora biti minimalistički dizajniran za početak je upravo zato što osigurava jednostavnost, za razliku od sustava koji nisu minimalistički dizajnirani. Brendiranje je bitno radi osjećaja autentičnosti same desktop aplikacije.
+
+### 4.2 Upotrebljivost softvera
+* **NZ-02** - _Jednostavnost korištenja i intuitivnost_.
+
+Desktop aplikacija mora biti dizajnirana i napravljena na način da je jednostavna te da zaposlenici koji se upoznavaju sustav savladaju njegovo korištenje u najkraćem mogućem roku. Sučelje mora koristiti standardne i intuitivne UI kontrole te padajuće izbornike kako bi se maksimalno smanjila mogućnost pogrešnog unosa podataka od strane korisnika aplikacije. Iako je ovo opcionalna mogućnost (padajući izbornik), najbolji je način odražavanja baze podataka najtočnijom.
+
+Sustav mora podržavati različite razine pristupa; agenti ne smiju vidjeti ukupne prihode agencije.
 
 ### 4.3 Okruženje i izvođenje
 * **Zahtjev:** Aplikacija se mora izvoditi stabilno na Windows 10/11 okruženju s minimalno 4GB RAM-a.
