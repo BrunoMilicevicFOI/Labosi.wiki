@@ -164,7 +164,7 @@ LOGIN
 ### FZ03 Ažuriranje i brisanje tura
 | Identifikator | FZ03 |
 | :-- | :-- |
-| **Zahtjev** | Desktop aplikacija je obavezan omogućiti izmjene podataka svih postojećih tura te isto tako njihovo uklanjanje.**|
+| **Zahtjev** | **Desktop aplikacija je obavezan omogućiti izmjene podataka svih postojećih tura te isto tako njihovo uklanjanje.**|
 | **Obrazloženje** | Podaci s kojima agencija radi, kao što su cijene ruta, njihovo trajanje te samo održavanje tura su vrlo promjenjivi, što zbog valjskih čimbenika, što zbog samih odluka agencije. Također, postojanje mogućnosti brisanja omogućuje te osigurava da se izlete (ture) koje više nisu dostupne te su odrađene ili odgođene mogu obrisati iz sustava trajno.
 | **Prioritet** | 2 |
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
@@ -174,7 +174,7 @@ LOGIN
 ### FZ04 Evidencija rezervacije klijenata
 | Identifikator | FZ04 |
 | :-- | :-- |
-| **Zahtjev** | Desktop aplikacija mora imati omogućenu opciju unosa rezervacije gosta, podrazumijevajući da je gost u sustavu povezan sa samom rezervacijom te odabranom turom koju je odabrao.** |
+| **Zahtjev** | **Desktop aplikacija mora imati omogućenu opciju unosa rezervacije gosta, podrazumijevajući da je gost u sustavu povezan sa samom rezervacijom te odabranom turom koju je odabrao.** |
 | **Obrazloženje** | Rješenje digitalne evidencije rezervacije klijenata bi rješavao problem ručnog praćenja i vođenja prijava te problema koji nastaju uz njega. Navedenom funkcijom bi zaposlenici za komunikacije i rezervacije bi jednostavnije vodili podatke o gostima te rutama kojima pripadaju što značajno olakšava daljni rad |
 | **Način provjere** | Unos nove rezervacije putem desktop aplikacije i provjera ispravnog povezivanja gosta s odabranom turom. Provjera se vidi u bazi padataka u povezanosti vanjskim ključem u bazi podataka između određene rute te određenog gosta. |
 | **Prioritet** | 1 |
@@ -195,7 +195,7 @@ LOGIN
 ### FZ06 Prikaz dostupnosti mjesta
 |Identifikator | FZ06 |
 | :-- | :-- |
-| **Zahtjev** | Sustav mora prikazivati preostali broj slobodnih mjesta za svaku pojedinu turu.** |
+| **Zahtjev** | **Sustav mora prikazivati preostali broj slobodnih mjesta za svaku pojedinu turu.** |
 | **Obrazloženje** | Zaposlenicima koji rade s gostima je uvijek potrebna brza informacija o preostalom stanju mjesta na pojedinoj ruti zbog davanja ažurnih podataka samome gostu. |
 | **Način provjere** | Potrebno je testirati sustav na način da se unese nova rezervacija te se provjeri je li podatak o stanju kapaciteta za određenu rutu promijenio, odnosno smanjio za točan broj osoba. Također, matematički se može provjeriti radi li sustav (Broj slobodnih mjesta = definirani kapacitet - broj unesenih razlika). |
 | **Prioritet** | 1 |
@@ -205,11 +205,25 @@ LOGIN
 ### FZ07 Izračun prihoda po turi
 |Identifikator | FZ07 |
 | :-- | :-- |
-| **Zahtjev** | Desktop aplikacija je obavezna omogućiti prikaz ukupno ostavrenog prihoda te profita za svaku određenu rutu.** |
+| **Zahtjev** | **Desktop aplikacija je obavezna omogućiti prikaz ukupno ostavrenog prihoda te profita za svaku određenu rutu.** |
 | **Obrazloženje** | Ovom funkcijom agenciji se omogućuje jasan uvid u financije te isplativost ulaganja u pojedine ture koje imaju u ponudi. Uvođenjem ove funkcije uklanja se potreba za dugotrajnim svakodnevnim računanjem prometa na kraju svakog radnog dana i kraja sezone. |
 | **Način provjere** | Usporedba ručnog izračuna prihoda (prihod = umnožak cijene i broja putnika za danu rutu) sa dobivenim rezultatom, odnosno izvješajem od strane aplikacije za različite rute te količinu turista. |
 | **Prioritet** | 2 |
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
+---
+
+### FZ08 Generiranje izvještaja o ukupnom prihodu
+|Identifikator | FZ08 |
+| :-- | :-- |
+| **Zahtjev** | **Desktop aplikacija mora generirati financijski izvještaj za zadano vremensko razdoblje** |
+| **Obrazloženje** | Financijski izvještaji temeljeni na izračunima prihoda po turi su potrebni za analizu cjelokupnog poslovanja te olakšava daljnje odlučivanje u njemu. Omogućuje uvid u ukupne financije agencije bez potrebe za pregledom svake pojedinačne rezervacije. |
+| **Način provjere** | Generiranje financijskog izvještaja za odabrano vremensko razdoblje te potvrda točnosti iskazanog ukupnog iznosa. Mogućnost usporedbe ručno izrađenog izvještaja te generiranog financijskog izvještaja. |
+| **Prioritet** | 2 |
+| **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
+---
+
+
+
 ---
 
 
