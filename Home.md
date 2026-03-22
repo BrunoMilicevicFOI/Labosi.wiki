@@ -110,6 +110,21 @@ Softver Varaždin Tour Manager (VTM) isključivo je namjenjen za zaposlenike age
 
 **Sigurnosna ograničenja pristupa** - umjesto jedinstvenog ulaza, zaposlenici, odnosno korisnici sustava dobivaju uloge koje određuju što mogu mijenjati. Osobe zadužene za organizaciju i planiranje ne dijele iste mogućnosti kao one koji su zaduženi za komunikaciju i rezervacije.
 
+### 2.5 Pretpostavke i ovisnosti
+
+**Pretpostavke:**
+
+* **Točnost unosa podataka** – pretpostavlja se da će zaposlenici agencije redovno i ispravno ažurirati katalog dostupnih i popunjenih tura, uključujući termine i maksimalne kapacitete. Sustav se oslanja na ove podatke kako bi ispravno spriječio prekoračenje mjesta.
+
+* **Tehnička obučenost osoblja** – podrazumijeva se da će svi zaposlenici proći osnovnu obuku za rad u desktop aplikaciji kako bi se osiguralo ispravno evidentiranje podataka o klijentima, rutama te rezervacijama.
+
+* **Stabilnost uredske infrastrukture** – pretpostavlja se da su računala u uredu agencije hardverski adekvatna za pokretanje aplikacije te da će lokalna mreža biti stabilna radi usklađivanja podataka između različitih radnih mjesta.
+
+**Ovisnosi:**
+
+**Usklađenost s pravnom regulativom** – budući da se obrađuju podaci o klijentima, rad sustava ovisi o usklađenosti s trenutnim zakonima o zaštiti osobnih podataka (GDPR).
+
+**Konzistentnost podataka** - ispravno funkcioniranje zaštite od dvostrukih rezervacija izravno ovisi o tome da se svaka rezervacija unese u sustav odmah po primitku.
 ---
 
 # 3. Funkcionalni zahtjevi
