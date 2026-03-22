@@ -1,4 +1,4 @@
-# Specifikacija softverskih zahtjeva: Varaždin Tour Manager
+# Specifikacija softverskih zahtjeva za _Softver za upravljanje turističkim turama u okolici Varaždina_
    
 **Autor:** Bruno Miličević  
 **Datum izrade:** 17. ožujka 2026.  
