@@ -203,7 +203,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
 
-### FZ07 - Izračun prihoda po turi
+### FZ07 - Generiranje izvještaja prihoda po turi
 |Identifikator | FZ07 |
 | :-- | :-- |
 | **Zahtjev** | **Desktop aplikacija je obavezna omogućiti prikaz ukupno ostavrenog prihoda te profita za svaku određenu rutu.** |
@@ -213,7 +213,7 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
 
-### FZ08 - Generiranje izvještaja o ukupnom prihodu
+### FZ08 - Prikaz statističkih podataka o ukupnom prihodu
 |Identifikator | FZ08 |
 | :-- | :-- |
 | **Zahtjev** | **Desktop aplikacija mora generirati financijski izvještaj za zadano vremensko razdoblje** |
