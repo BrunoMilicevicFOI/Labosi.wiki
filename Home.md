@@ -93,8 +93,12 @@ Na stolnim računalima ga koriste suradnici u ulozi rezervacija i vođenja finan
 **Izrada izvještaja o poslovanju** - prikupljanje informacija o popunjenosti kapaciteta na pojedinoj ruti provodi sustav automatski te se time prihodi koje agencija ostvari bilježe redovito. Na temelju tih zapisa stvaraju se pregledi aktivnosti. U njima je vidljiva dinamika tržišta, odnosno ponude i potražnje kroz razdoblje. Periodičnost izvještavanja osigurava kontinuiran pristup podacima.
 
 ### 2.3 Karakteristike korisnika
-* **Organizatori tura**: Napredni korisnici koji upravljaju bazom izleta i financijama.
-* **Agenti**: Operativni zaposlenici fokusirani na brzi unos rezervacija i rad s klijentima.
+
+Softver Varaždin Tour Manager (VTM) isključivo je namjenjen za zaposlenike agencije koji su podijeljeni u dvije primarne uloge prema njihovim svakodnevnim zadacima te razinama odgovornosti navedenim u zahtjevu naručitelja.
+
+**Zaposlenici za organizaciju i planiranje** - U svakodnevnom radu oslanjaju se na duboko razumijevanje sadržaja putovanja: znaju sve o baroknim dvorcima, Trakošćanu ili programima tijekom Špancirfesta. Kada koriste alate, traže stabilnu platformu unutar koje mogu samostalno dodavati nove aranžmane. Izmjene trenutnih programa provode bez poteškoća, a one ture koje više nisu aktivne jednostavno brišu iz prodajnog repertoara. Nadzor nad poslovanjem za njih znači pristup jasnim brojkama: žele pratiti zaradu po pojedinoj turističkoj ponudi. Također redovito generiraju izvatke o prihodima prema vremenskim okvirima da bi ocijenili performanse cjelokupnog tima.
+
+**Zaposlenici za komunikaciju i rezervacije** - i ljudi izvode poslove koji uključuju direktni kontakt s gostima, istovremeno unoseći informacije u program. Različite osobe među njima imaju nejednaku razinu iskustva s tehnologijom, zbog čega mora postojati alat koji podržava lakši tijek posla i manje grešaka. Upravo oni vode evidenciju o dogovorenim dolascima, upisuju osnovne podatke gostiju kao što su imena i broj sudionika. Kada obavljaju svoj posao, najčešće koriste funkciju koja pokazuje koliko ima slobodnih mjesta, time sprječavaju prepopunjavanje i drže ažuran pregled aktivnosti. Zbog intenzivnog ritma rada, posebno u vrhuncima turističke godine, važno je da sve što vide na ekranu bude jasno i pouzdano, inače se pojavljuju situacije poput dvaput zabilježenih termina.
 
 ---
 
