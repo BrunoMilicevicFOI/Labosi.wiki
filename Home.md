@@ -232,9 +232,14 @@ LOGIN
 | **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 
 ---
-
-
-
+### FZ10 Upravljanje razinama pristupa i registracija u sustav
+| Identifikator | FZ10 |
+| :-- | :-- |
+| **Zahtjev** | **Desktop aplikacija mora pružiti sigurnu registraciju i prijavu u sustav za svakoga zaposlenika te samim time sustav mora ograničiti funkcionalnosti ovisno o tome iz kojeg se sektora zaposlenik prijavio.** |
+| **Obrazloženje** | Svaki zaposlenik ima mogućnost pristupiti onim funkcionalnostima koje su predodređene za njegovo područje. Ovime se osigurava paralelnost odvijanja procesa bez ikakve kolizije ili smetanja jednih drugima. Također svaki zaposlenik dobiva svoju šifru i korisničko ime kojim ulazi u sustav.|
+| **Način provjere** | Prijava u sustav s korisničkim računom zaposlenika koji radi u odjelu organizacije te pokušaj pristupa modulima i funkcijama koje pripadaju zaposleniku koji radi u odjelu komunikacije i rezervacije. Ukoliko sustav ne dozvoljava pristup tim modulimama, tada sustav javlja grešku. Ukoliko na početku već korisničko ime ili lozinka nisu točni, tada korsinik ni ne može ući u sustav. |
+| **Prioritet** | 1 |
+| **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 ---
 # 4. Nefunkcionalni zahtjevi
 
