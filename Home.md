@@ -126,6 +126,7 @@ Softver Varaždin Tour Manager (VTM) isključivo je namjenjen za zaposlenike age
 
 * **Konzistentnost podataka** - ispravno funkcioniranje zaštite od dvostrukih rezervacija izravno ovisi o tome da se svaka rezervacija unese u sustav odmah po primitku.
 
+
 ### 2.6 Ostalo
 
 Daljnja specifikacija spomenutih aspekata nije potrebna.
