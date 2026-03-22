@@ -122,9 +122,14 @@ Softver Varaždin Tour Manager (VTM) isključivo je namjenjen za zaposlenike age
 
 **Ovisnosi:**
 
-**Usklađenost s pravnom regulativom** – budući da se obrađuju podaci o klijentima, rad sustava ovisi o usklađenosti s trenutnim zakonima o zaštiti osobnih podataka (GDPR).
+* **Usklađenost s pravnom regulativom** – budući da se obrađuju podaci o klijentima, rad sustava ovisi o usklađenosti s trenutnim zakonima o zaštiti osobnih podataka (GDPR).
 
-**Konzistentnost podataka** - ispravno funkcioniranje zaštite od dvostrukih rezervacija izravno ovisi o tome da se svaka rezervacija unese u sustav odmah po primitku.
+* **Konzistentnost podataka** - ispravno funkcioniranje zaštite od dvostrukih rezervacija izravno ovisi o tome da se svaka rezervacija unese u sustav odmah po primitku.
+
+### 2.6 Ostalo
+
+Daljnja specifikacija spomenutih aspekata nije potrebna.
+
 ---
 
 # 3. Funkcionalni zahtjevi
