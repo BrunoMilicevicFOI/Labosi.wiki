@@ -1,7 +1,7 @@
 # Specifikacija softverskih zahtjeva: Varaždin Tour Manager
    
 **Autor:** Bruno Miličević  
-**Datum izrade:** 21. ožujka 2026.  
+**Datum izrade:** 17. ožujka 2026.  
 **Nositelji kolegija:** Izv. prof. dr. sc. Zlatko Stapić, Prof. dr. sc. Vjeran Strahonja  
 **Mentor:** Lea Masnec, mag. inf.
 
