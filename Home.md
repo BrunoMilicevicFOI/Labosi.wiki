@@ -139,15 +139,14 @@ U tablici su navedeni zahtjevi koji strogo prate smjernice atomarnosti i mjerlji
 
 LOGIN
 
-### F01 Pregled kataloga tura
+### FZ01 Pregled kataloga tura
 | Identifikator | FZ01 |
 | :--- | :--- |
 | **Zahtjev** | **Desktop aplikacija mora omogućiti prikazivanje tablice svih trenutno dostupnih tura.** |
 | **Obrazloženje** | Pregled kataloga ključan je za brz rad pri informiranju gostiju o ponudi trenutnih ruta te ovakav prikaz omogućuje zaposlenicima agencije da vide sve ključne parametre izleta bez potrebe za ručnim evidencijama. |
 | **Način provjere** | testiranje validacijom popisa tura iz baze podataka u kojoj su zapisane ture. Testiranje uključuje provjeru učitavaju li se ispravno svi nazivi, trajanja te cijene testnih tura te provjera kapaciteta te njegova popunjenost. |
 | **Prioritet** | 1 |
-| **Izvor** | Korisnički zahtjevi za Softver za upravljanje turističkim turama u okolici Varaždina |
-| **Porijeklo** | Tim (projektant) |
+| **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 
 ---
 
@@ -158,8 +157,7 @@ LOGIN
 | **Obrazloženje** | Dio posla turističke agencije je redovito dodavanje te ažuriranje ruta što uključuje sezonske izlete poput Špancirfesta ili posjeta Trakošćanu uz mnoge druge. Desktop aplikacija mora podržavati unos specifičnih detalja kao što su maksimalan broj sudionika rute te cijena po osobi kako bi se izbjegle organizacijske nejasnoće u poslovanju te kako bi se na kraju dobio financijski izvještaj za navedenu turu. |
 | **Način provjere** | Unos nove ture putem administrativnog sučelja te provjera njezina pojavljenja u ažuriranoj bazi podataka. Potrebno je provjeriti da sustav ispravno sprema sve podatke u bazu bez gubitka podataka. |
 | **Prioritet** | 1 |
-| **Izvor** | Korisnički zahtjevi za Softver za upravljanje turističkim turama u okolici Varaždina |
-| **Porijeklo** | Tim (projektant) |
+| **Izvor/Porijeklo** | Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici Varaždina |
 
 ---
 
