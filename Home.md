@@ -312,8 +312,20 @@ Desktop aplikacija mora podržavati sustav koji automatski kreira sigurnosnu kop
 
 # 5. Skice zaslona
 
-U skladu s uputama, skice (wireframe) prikazuju ključne interakcije korisnika s aplikacijom.
+Skice zaslona su vlastoručno izrađene u online alatu Figma, alatu za dizajn korisničkog sučelja (GUI-a). Svaka skica zaslona je napravljena na način da funkcionalno, logički i fizički odgovara svih zahtjevima naručitelja.
 
-1. **Skica 5.1: Glavni prozor** - Prikaz liste tura i statusa slobodnih mjesta (Referenca na F02).
-2. **Skica 5.2: Dijalog za rezervaciju** - Sučelje za unos podataka klijenta s validacijom (Referenca na F03 i F04).
-3. **Skica 5.3: Izvještaji** - Grafički i tablični prikaz prihoda i statistike (Referenca na F06 i F08).
+### 5.1 **Slika autentifikacije**
+<img width="703" height="657" alt="image" src="https://github.com/user-attachments/assets/d0629568-1315-4b2d-9433-fb6b1a82396d" />
+
+### 5.2 **Skica glavnog prozora**
+* Prikaz liste tura i statusa slobodnih mjesta
+<img width="1381" height="700" alt="image" src="https://github.com/user-attachments/assets/c190204a-4144-4473-aac8-9e40a8df9918" />
+
+### 5.3 **Skica dijaloga za rezervaciju**.
+* Sučelje za unos podataka klijenta s validacijom
+<img width="513" height="452" alt="image" src="https://github.com/user-attachments/assets/35503170-8a87-4738-a496-de9aae3f45b0" />
+
+
+### 5.4 **Skica financijskog izvještaja**
+* Grafički i tablični prikaz prihoda i statistike
+<img width="776" height="811" alt="image" src="https://github.com/user-attachments/assets/69f63829-ab29-4ce0-909a-3e40149ebc4c" />
