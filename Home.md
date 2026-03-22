@@ -56,7 +56,10 @@ Pomoćnik za organizaciju posjeta Varaždina može se koristiti samo unutar ured
 * **Katalog tura**: Evidencija svih ponuđenih turističkih programa.
 
 ### 1.4 Reference
-* Dodati linkove na figmu, i ostale kao u primjeru - **podsjetik**
+* Korisnički zahtjevi za softver za upravljanje turističkim turama u okolici (dokument u sustavu Moodle).
+* 830-1998 - IEEE Recommended Practice for Software Requirements Specifications.
+* INCOSE karakteristike zahtjeva (dokument u sustavu Moodle).
+* Online alat Figma (https://www.figma.com/, pristupano 19.3.2026.).
 
 ### 1.5 Struktura dokumenta
 Dokument obuhvaća niz međusobno povezanih dijelova, pri čemu svaki slijedi logičan korak prema detaljnijem razumijevanju rješenja. Početak postavlja osnove te ovdje nalazimo jasnu svrhu, granice projekta te objašnjene pojmove koji će se kasnije upotrebljavati u nastavku.
